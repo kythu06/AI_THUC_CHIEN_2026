@@ -8,7 +8,7 @@ export default defineConfig({
     headless: true
   },
   webServer: {
-    command: "node dist/server/index.js",
+    command: "node backend/dist/index.js",
     url: "http://127.0.0.1:3005/api/health",
     env: {
       NODE_ENV: "production",

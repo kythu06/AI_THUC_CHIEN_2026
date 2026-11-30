@@ -1,7 +1,9 @@
 node_modules/
 dist/
-data/*.sqlite
-data/*.sqlite-*
+backend/dist/
+frontend/dist/
+backend/data/*.sqlite
+backend/data/*.sqlite-*
 .env
 test-results/
 playwright-report/
