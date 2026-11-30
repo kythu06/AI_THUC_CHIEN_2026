@@ -1,0 +1,112 @@
+{
+  "team": {
+    "teamName": "ADLC01 Team — AI Thực Chiến 2026",
+    "slogan": "Chuyển giao sản phẩm phần mềm chuẩn SDLC từ ý tưởng đến triển khai",
+    "description": "Đội ngũ 4 thành viên chuyên trách (PM, BA, FE, BE) phối hợp chặt chẽ theo quy trình Agile & Open-SDLC-Skills, tập trung xây dựng sản phẩm chất lượng cao, tốc độ nhanh và có khả năng kiểm chứng rõ ràng.",
+    "foundedYear": 2026,
+    "contactEmail": "nguyenlekythu3229@gmail.com",
+    "githubUrl": "https://github.com/kythu06/AI_THUC_CHIEN_2026"
+  },
+  "members": [
+    {
+      "id": "mem-pm-01",
+      "name": "Nguyễn Lê Kỳ Thư",
+      "role": "PM",
+      "roleTitle": "Product / Project Manager",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=PM-KyThu",
+      "shortBio": "Điều phối dự án Agile, định hình phạm vi MVP, quản lý rủi ro và đảm bảo tiến độ giao hàng qua GitHub Projects.",
+      "fullBio": "Chịu trách nhiệm định hướng sản phẩm (PRD/SRS), chia nhỏ Sprint Backlog theo nguyên tắc 'Make the flow work first', điều phối phối hợp giữa BA, FE, BE và nghiệm thu chất lượng đầu ra theo đúng Acceptance Criteria.",
+      "experienceYears": 3,
+      "skills": ["Product Strategy", "Sprint Planning", "GitHub Projects", "Risk Management", "E2E Verification"],
+      "projects": [
+        {
+          "title": "Profile Website Giới thiệu Team (MVP)",
+          "role": "Lead PM / Scrum Master",
+          "description": "Khởi tạo SRS, phân rã WBS cho 4 vai trò và điều phối Sprint 1 trên GitHub Project.",
+          "techStack": ["Open-SDLC-Skills", "GitHub Projects V2", "Agile/Scrum"],
+          "url": "https://github.com/users/kythu06/projects/3"
+        }
+      ],
+      "contacts": {
+        "email": "nguyenlekythu3229@gmail.com",
+        "github": "https://github.com/kythu06",
+        "linkedin": "https://linkedin.com/in/kythu06"
+      }
+    },
+    {
+      "id": "mem-ba-02",
+      "name": "Minh Anh",
+      "role": "BA",
+      "roleTitle": "Business Analyst",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=BA-MinhAnh",
+      "shortBio": "Phân tích nghiệp vụ, chuẩn hóa User Story thành đặc tả SRS và bộ tiêu chí kiểm thử AC rõ ràng.",
+      "fullBio": "Làm cầu nối giữa Stakeholder và đội ngũ kỹ thuật. Chuyên trách khai thác yêu cầu, đặt câu hỏi làm rõ phạm vi, thiết kế đặc tả chức năng (FR) và cấu trúc dữ liệu mẫu phục vụ đội ngũ phát triển.",
+      "experienceYears": 2,
+      "skills": ["Requirement Analysis", "SRS / PRD", "User Stories", "Acceptance Criteria", "Data Modeling"],
+      "projects": [
+        {
+          "title": "Profile Website Giới thiệu Team (MVP)",
+          "role": "Business Analyst",
+          "description": "Chuẩn hóa 5 Acceptance Criteria (AC1–AC5), chốt 3 câu hỏi mở với Stakeholder và xây dựng bộ dữ liệu mẫu.",
+          "techStack": ["SRS", "User Story Mapping", "JSON Schema"],
+          "url": "https://github.com/kythu06/AI_THUC_CHIEN_2026"
+        }
+      ],
+      "contacts": {
+        "email": "nguyenlekythu3229@gmail.com",
+        "github": "https://github.com/kythu06",
+        "linkedin": "https://linkedin.com/in/ba-team-sample"
+      }
+    },
+    {
+      "id": "mem-fe-03",
+      "name": "Hoàng Nam",
+      "role": "FE",
+      "roleTitle": "Frontend Developer",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=FE-HoangNam",
+      "shortBio": "Phát triển giao diện React/TypeScript hiện đại, tối ưu trải nghiệm Responsive đa thiết bị và tương tác mượt mà.",
+      "fullBio": "Chuyên sâu về hệ sinh thái React 19, TypeScript và TailwindCSS. Đảm bảo giao diện đạt chuẩn Accessibility, xử lý tốt các trạng thái bất đồng bộ (Skeleton Loading, Error Boundary) và hiệu năng LCP dưới 1.5s.",
+      "experienceYears": 2,
+      "skills": ["React 19", "TypeScript", "TailwindCSS", "Responsive UI", "Playwright E2E"],
+      "projects": [
+        {
+          "title": "Profile Website Giới thiệu Team (MVP)",
+          "role": "Frontend Developer",
+          "description": "Xây dựng Hero Section, Member Cards Grid, bộ lọc theo vai trò (Role Filter) và Modal chi tiết thành viên.",
+          "techStack": ["React", "TypeScript", "Vite", "TailwindCSS"],
+          "url": "https://github.com/kythu06/AI_THUC_CHIEN_2026"
+        }
+      ],
+      "contacts": {
+        "email": "nguyenlekythu3229@gmail.com",
+        "github": "https://github.com/kythu06",
+        "linkedin": "https://linkedin.com/in/fe-team-sample"
+      }
+    },
+    {
+      "id": "mem-be-04",
+      "name": "Quốc Bảo",
+      "role": "BE",
+      "roleTitle": "Backend Developer",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=BE-QuocBao",
+      "shortBio": "Thiết kế kiến trúc API chuẩn RESTful với Node.js/Express, SQLite và đảm bảo độ tin cậy bằng Unit/API Tests.",
+      "fullBio": "Phụ trách thiết kế Data Schema, xây dựng hệ thống Backend API tách biệt hoàn toàn dữ liệu khỏi giao diện (tránh hardcode), kiểm soát dữ liệu đầu vào với TypeScript/Zod và kiểm thử tích hợp với Vitest & Supertest.",
+      "experienceYears": 3,
+      "skills": ["Node.js", "Express", "TypeScript", "SQLite", "Vitest & Supertest"],
+      "projects": [
+        {
+          "title": "Profile Website Giới thiệu Team (MVP)",
+          "role": "Backend Developer",
+          "description": "Cung cấp REST API (/api/team, /api/members, /api/members/:id) nạp từ SQLite/Seed Data và viết API tests.",
+          "techStack": ["Node.js 24", "Express 5", "node:sqlite", "TypeScript"],
+          "url": "https://github.com/kythu06/AI_THUC_CHIEN_2026"
+        }
+      ],
+      "contacts": {
+        "email": "nguyenlekythu3229@gmail.com",
+        "github": "https://github.com/kythu06",
+        "linkedin": "https://linkedin.com/in/be-team-sample"
+      }
+    }
+  ]
+}
